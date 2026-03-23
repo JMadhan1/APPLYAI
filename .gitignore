@@ -1,0 +1,30 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+*.egg-info/
+dist/
+.venv/
+venv/
+env/
+
+# ── Backend local data ────────────────────────────────────────────────────────
+backend/applications_store.json
+backend/.write_test
+
+# ── Node / Next.js ─────────────────────────────────────────────────────────────
+frontend/node_modules/
+frontend/.next/
+frontend/.env.local
+# Local Windows build output (not needed on Vercel)
+.applyai-deps/
+.applyai-next/
+
+# ── Vercel ───────────────────────────────────────────────────────────────────
+.vercel/
+
+# ── OS ───────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
